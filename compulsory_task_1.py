@@ -44,13 +44,15 @@ class Course:
 
 # Subclass
 class OOPCourse(Course):
-    """A subclass of Course that represents an OOP course with additional attributes and methods."""
-    def __init__(self):
-        self.description = "OOP Fundamentals"
-        self.trainer = "Mr Anon A. Mouse"
+    """Represent an OOP course that inherits from Course."""
+
+    def __init__(self, description, trainer):
+        """Initialise the course description and trainer."""
+        self.description = description
+        self.trainer = trainer
 
     def trainer_details(self):
-        """Display the course description and trainer details."""
+        """Display the course description and trainer."""
         print("Course:", self.description)
         print("Trainer:", self.trainer)
 
@@ -58,9 +60,7 @@ class OOPCourse(Course):
         """Display the course ID."""
         print("Course ID: #12345")
 
-
-# Creating an Object
-course_1 = OOPCourse()
+course_1 = OOPCourse("OOP Fundamentals", "Mr Anon A. Mouse")
 
 # CAlling methods
 course_1.contact_details()
