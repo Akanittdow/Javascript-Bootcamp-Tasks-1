@@ -21,29 +21,43 @@ methods.
 
 Author: Akani Touch Makhubele
 """
+
+
 # Parent class
 class Course:
+    """A class to represent a course with contact details
+      and location information.
+      Attributes:
+        name (str): The name of the course.
+        contact_website (str): The contact website for the course."""
     name = "Fundamentals of Computer Science"
     contact_website = "www.hyperiondev.com"
 
     def contact_details(self):
+        '''Display the contact details of the course.'''
         print("Please contact us by visiting", self.contact_website)
 
     def location(self):
+        """Display the location of the head offices."""
         print("Our head offices are located in Cape Town")
-        
+
+
 # Subclass
 class OOPCourse(Course):
+    """A subclass of Course that represents an OOP course with additional attributes and methods."""
     def __init__(self):
         self.description = "OOP Fundamentals"
         self.trainer = "Mr Anon A. Mouse"
 
     def trainer_details(self):
+        """Display the course description and trainer details."""
         print("Course:", self.description)
         print("Trainer:", self.trainer)
 
     def show_course_id(self):
+        """Display the course ID."""
         print("Course ID: #12345")
+
 
 # Creating an Object
 course_1 = OOPCourse()
